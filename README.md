@@ -1,4 +1,4 @@
-# k8s-deployer
+# k8s-deployer [![Build and Push Docker Image](https://github.com/nazmang/k8s-deployer/actions/workflows/build.yml/badge.svg)](https://github.com/nazmang/k8s-deployer/actions/workflows/build.yml)
 
 A universal Docker image containing all necessary tools for Kubernetes deployments and operations.
 
